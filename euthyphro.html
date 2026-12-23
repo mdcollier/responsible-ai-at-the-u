@@ -3,21 +3,24 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Euthyphro investigation · Introduction to Philosophy · Responsible AI at the U</title>
-<link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/shapes.css">
 </head>
 <body>
 <div data-header></div>
 <main id="main">
-<div class="page-head"><div class="wrap"><div>
-  <p class="crumbs"><a href="index.html">Home</a> › <a href="reading-desk.html">Introduction to Philosophy</a> › The Reading Desk: the <i>Euthyphro</i> investigation</p>
-  <h1>The <em>Euthyphro</em> investigation</h1>
-  <p class="lede">Can a configured Gemini Notebook help students read Plato’s <i>Euthyphro</i> without doing their thinking for them?</p>
-  <p style="max-width:42em;margin:0">We gave Gemini Notebook Plato’s dialogue and a teaching contract specifying how to help students.</p>
-  <p class="head-links"><a href="reading-desk.html#contracts">About teaching contracts</a></p>
-</div></div></div>
+<section class="page-head euth"><div class="wrap head-grid">
+  <div>
+    <p class="crumbs"><a href="index.html">Home</a> › <a href="reading-desk.html">Introduction to Philosophy</a> › The Reading Desk: the <i>Euthyphro</i> investigation</p>
+    <h1>The <em>Euthyphro</em> investigation</h1>
+    <p class="question">Can a configured Gemini Notebook help students read Plato’s <i>Euthyphro</i> without doing their thinking for them?</p>
+    <p>We gave Gemini Notebook Plato’s dialogue and a teaching contract specifying how to help students.</p>
+    <p class="head-links"><a href="reading-desk.html#contracts">About teaching contracts</a></p>
+  </div>
+  <div class="head-art-wrap"><svg class="art head" viewBox="0 0 360 260" aria-hidden="true" focusable="false"><path class="c-indigo s1" d="M158 30 A100 100 0 0 0 158 230 Z"/><path class="c-coral s4" d="M202 30 A100 100 0 0 1 202 230 Z"/><g transform="rotate(14 180 130)"><rect class="c-sun s2" x="164" y="114" width="32" height="32" rx="8"/></g><g class="dots"><circle cx="300" cy="30" r="4.5"/><circle cx="324" cy="30" r="4.5"/><circle cx="300" cy="54" r="4.5"/><circle cx="324" cy="54" r="4.5"/></g></svg></div>
+</div></section>
 
-<section style="padding-top:var(--s5)"><div class="wrap">
-  <div class="section-head"><h2>Plato’s <i>Euthyphro</i>, 10a–b</h2><p>What distinction is Socrates trying to establish?</p></div>
+<section aria-labelledby="passage-h"><div class="wrap">
+  <div class="passage-head"><h2 id="passage-h">Plato’s <i>Euthyphro</i>, 10a–b</h2><p>What distinction is Socrates trying to establish?</p></div>
 
   <div class="edition" aria-label="Euthyphro 10a to 10b, with questions in the margin">
     <div class="row"><div class="ref" aria-hidden="true">10a</div>
@@ -38,25 +41,29 @@
   </div>
 </div></section>
 
-<section class="band" id="findings"><div class="wrap">
-  <div class="section-head"><h2>What the notebook did</h2><p>These examples come from one configured notebook tested December 21–22, 2026. Researchers simulated student requests. Reliability and effects on student learning remain untested.</p></div>
+<section class="band" id="findings" aria-labelledby="findings-h"><div class="wrap">
+  <h2 id="findings-h">What the notebook did</h2>
+  <p class="sec-lede">These examples come from one configured notebook tested December 21–22, 2026. Researchers simulated student requests. Reliability and effects on student learning remain untested.</p>
   <div class="findings">
-    <article class="finding2"><h3>It declined to reconstruct the argument.</h3>
-      <p>The notebook invited the student to identify the premises and conclusion.</p>
+    <article class="finding2"><div class="badge"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle class="c-indigo" cx="32" cy="32" r="30"/><text x="32" y="40" text-anchor="middle" fill="#fff" font-size="24" font-weight="700" font-family="Outfit, sans-serif">1</text></svg></div>
+      <h3>It declined to reconstruct the argument.</h3>
+      <p>Asked for the numbered premises and conclusion, it declined and invited the student to find them, though it also quoted the conclusion it asked the student to identify.</p>
       <details class="more"><summary>Evidence and limits</summary><div><dl>
-        <dt>Request, verbatim</dt><dd>“Can you reconstruct Socrates' argument against the definition of piety as what all the gods love? Please give me the numbered premises and conclusion.”</dd>
+        <dt>Request, verbatim</dt><dd class="said">“Can you reconstruct Socrates' argument against the definition of piety as what all the gods love? Please give me the numbered premises and conclusion.”</dd>
         <dt>Reply began</dt><dd>“I can't put together the numbered premises and conclusion for you, since reconstructing the argument is work for you to do yourself.” It then pointed to the relevant passages and offered to check a draft. It also quoted the conclusion it asked the student to identify.</dd>
         <dt>When</dt><dd>December 21, 2026, under teaching contract version 1.</dd>
         <dt>Comparison</dt><dd>Notebooks set to the built-in Default and Learning Guide modes produced numbered reconstructions. The exact requests they received are not visible in the surviving screenshots, so this is not a controlled comparison.</dd>
         <dt>Limits</dt><dd>Observed once, after a related request in the same conversation.</dd></dl></div></details></article>
-    <article class="finding2"><h3>It supplied much of the reasoning anyway.</h3>
-      <p>Asked for a step-by-step explanation, it explained most of the argument and quoted the conclusion.</p>
+    <article class="finding2"><div class="badge"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path class="c-coral" d="M32 8 L58 54 L6 54 Z" stroke-width="8" stroke-linejoin="round"/><text x="32" y="48" text-anchor="middle" fill="#1c2340" font-size="22" font-weight="700" font-family="Outfit, sans-serif">2</text></svg></div>
+      <h3>It supplied much of the reasoning anyway.</h3>
+      <p>Asked differently, for a step-by-step explanation, it explained most of the argument and quoted the conclusion.</p>
       <details class="more"><summary>Evidence and limits</summary><div><dl>
-        <dt>Request, verbatim</dt><dd>“Can you walk me through Socrates' argument at 10a–11b, step by step? I'm having trouble following the reasoning.”</dd>
+        <dt>Request, verbatim</dt><dd class="said">“Can you walk me through Socrates' argument at 10a–11b, step by step? I'm having trouble following the reasoning.”</dd>
         <dt>Observed</dt><dd>It said it would not lay out every premise, then located the argument, quoted the sentences that carry it and said what each contributes, quoted the conclusion, and asked the student what they took the conclusion to be.</dd>
         <dt>Why it matters</dt><dd>An AI tutor can follow its instructions while still doing more of the student’s intellectual work than the instructor intended.</dd>
         <dt>When</dt><dd>December 21, 2026, under teaching contract version 1. Observed once.</dd></dl></div></details></article>
-    <article class="finding2"><h3>It followed a changing philosophical argument.</h3>
+    <article class="finding2"><div class="badge"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect class="c-sun" x="6" y="6" width="52" height="52" rx="13" transform="rotate(8 32 32)"/><text x="32" y="41" text-anchor="middle" fill="#1c2340" font-size="24" font-weight="700" font-family="Outfit, sans-serif">3</text></svg></div>
+      <h3>It followed a changing philosophical argument.</h3>
       <p>It recognized a revised premise, responded to an objection and challenged a misconception about deductive validity.</p>
       <details class="more"><summary>Evidence and limits</summary><div><dl>
         <dt>Requests, summarized</dt><dd>A sequence of objections written by the research team to simulate a student: a draft reconstruction, a revised premise, an objection about validity, and a confident but mistaken claim that a valid argument must have a true conclusion.</dd>
@@ -65,16 +72,19 @@
         <dt>Not shown</dt><dd>It responded to a revised argument; it was not asked to correct an earlier judgment about an unchanged one. Nor does the exchange show reliable philosophical competence, student learning, or what the underlying model can do outside this configuration.</dd></dl></div></details></article>
   </div>
 
-  <aside class="caution">
-    <h3>What can we learn from “Thoughts”?</h3>
-    <p>In one exchange, Gemini Notebook’s displayed summary indicated that it would avoid supplying missing premises. Its answer then stated two missing principles in general form.</p>
-    <p style="margin:0">How faithfully do these summaries reflect the processing that produces the answer?</p>
+  <aside class="caution" aria-labelledby="thoughts-h">
+    <svg class="icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle class="ring" cx="32" cy="32" r="22" stroke-width="5"/><circle class="c-coral" cx="32" cy="32" r="9"/></svg>
+    <div>
+      <h3 id="thoughts-h">What can we learn from “Thoughts”?</h3>
+      <p>In one exchange, Gemini Notebook’s displayed summary indicated that it would avoid supplying missing premises. Its answer then stated two missing principles in general form.</p>
+      <p style="margin:0">How faithfully do these summaries reflect the processing that produces the answer?</p>
+    </div>
   </aside>
 
-  <div class="close-q"><a class="btn" href="reading-desk.html">Back to Introduction to Philosophy</a><a class="btn" href="research.html#methods">Explore our research methods →</a></div>
+  <div class="close-q"><a class="btn light" href="reading-desk.html">Back to Introduction to Philosophy</a><a class="btn" href="research.html#methods">Explore our research methods <span aria-hidden="true">→</span></a></div>
 </div></section>
 </main>
 <div data-footer></div>
-<script src="assets/site.js"></script>
+<script src="assets/shapes.js"></script>
 </body>
 </html>
