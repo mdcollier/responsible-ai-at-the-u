@@ -1,0 +1,9 @@
+# Responsible AI at the U
+
+*Teaching, Learning and University Service with Google Workspace*
+
+The files of the public website at <https://mdcollier.github.io/responsible-ai-at-the-u/>, a static site with no build step.
+
+An independent academic research initiative. Not affiliated with, sponsored by or endorsed by Google. Google, Google Workspace and Gemini are trademarks of Google LLC. Canvas is a trademark of Instructure, Inc.
+
+The *Euthyphro* passage is from H. N. Fowler's 1914 translation, as published by the Perseus Digital Library under CC BY-SA 4.0.

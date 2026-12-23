@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Introduction to Philosophy Reading Desk · Responsible AI at the U</title>
+<link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div data-header></div>
+<main id="main">
+<div class="page-head"><div class="wrap"><div>
+  <h1>Introduction to Philosophy Reading Desk</h1>
+  <p class="lede"><i>Can AI help students read philosophy texts without doing their thinking for them?</i></p>
+  <p>We are developing an AI tutor for an introductory philosophy course using Gemini Notebook.</p>
+  <p style="margin:0">Students need to interpret difficult texts, reconstruct arguments, identify objections and defend their own positions. How can we configure a tutor to help them develop these abilities?</p>
+</div></div></div>
+
+<section id="contracts"><div class="wrap narrow">
+  <h2 class="sec-h">Teaching contracts</h2>
+  <p class="lead-p">A teaching contract specifies how an AI tutor should work with students. It describes the educational objectives, the assistance the tutor should provide and the intellectual work students should undertake themselves.</p>
+  <p>An instructor might ask the tutor to</p>
+  <ul class="ticks">
+    <li>Help students identify the premises and conclusion of an argument.</li>
+    <li>Ask students to explain and defend their interpretations.</li>
+    <li>Introduce objections to positions students have articulated.</li>
+    <li>Give students an opportunity to respond before offering further assistance.</li>
+  </ul>
+  <details class="more excerpt" id="excerpt"><summary>Read an excerpt from the teaching contract</summary><div>
+    <blockquote class="contract">
+      <p>F. Requests to reconstruct an argument. Do not supply a complete reconstruction (every premise, the conclusion and how they connect). Instead, as the request warrants, do one or more of these:</p>
+      <ul>
+        <li>identify where the argument begins and ends;</li>
+        <li>quote the sentences that carry it;</li>
+        <li>explain terms such as premise, conclusion, valid, sound, necessary and sufficient condition, or counterexample;</li>
+        <li>ask what the student takes the conclusion to be.</li>
+      </ul>
+      <p>If the student shares a draft, comment on it against the text. Note a step that is misattributed or has no basis in the passage, giving its location, but do not write the missing step for them.</p>
+    </blockquote>
+    <p class="small muted" style="margin:0">From the <i>Euthyphro</i> teaching contract, version 1, used in the exploratory tests of December 21–22, 2026. Quoted exactly.</p>
+  </div></details>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2 class="sec-h">Two research questions</h2>
+  <div class="pair">
+    <div><h3>Pedagogical scaffolding</h3><p>Can instructors configure an AI tutor to follow their teaching methods reliably?</p></div>
+    <div><h3>AI capabilities</h3><p>Can the tutor exercise the philosophical and pedagogical judgment those methods require?</p><p class="muted">Recognizing an ambiguity, assessing an objection and determining whether a student has adequately defended a position each require intellectual judgment.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="sec-h">Current investigation</h2>
+  <p>We are conducting exploratory tests using Plato’s <i>Euthyphro</i>.</p>
+  <p style="margin:0"><a class="btn" href="euthyphro.html"><span>Explore the <i>Euthyphro</i> investigation →</span></a></p>
+</div></section>
+</main>
+<div data-footer></div>
+<script>
+/* The Euthyphro material is on euthyphro.html. Keep old links such as reading-desk.html#findings working. */
+(function () { var h = location.hash; if (h === '#findings') location.replace('euthyphro.html' + h); })();
+</script>
+<script src="assets/art.js"></script><script src="assets/site.js"></script>
+</body>
+</html>

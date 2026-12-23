@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Euthyphro investigation · Introduction to Philosophy Reading Desk · Responsible AI at the U</title>
+<link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div data-header></div>
+<main id="main">
+<div class="page-head"><div class="wrap"><div>
+  <p class="crumbs"><a href="index.html">Home</a> › <a href="reading-desk.html">Introduction to Philosophy Reading Desk</a> › The <i>Euthyphro</i> investigation</p>
+  <h1>The <em>Euthyphro</em> investigation</h1>
+  <p class="lede">Can a configured Gemini Notebook help students read Plato’s <i>Euthyphro</i> without doing their thinking for them?</p>
+  <p style="max-width:42em;margin:0">We gave Gemini Notebook Plato’s dialogue and a teaching contract specifying how to help students.</p>
+  <p class="head-links"><a href="reading-desk.html#contracts">About teaching contracts</a></p>
+</div></div></div>
+
+<section style="padding-top:var(--s5)"><div class="wrap">
+  <div class="section-head"><h2>Plato’s <i>Euthyphro</i>, 10a–b</h2><p>What distinction is Socrates trying to establish?</p></div>
+
+  <div class="edition" aria-label="Euthyphro 10a to 10b, with questions in the margin">
+    <div class="row"><div class="ref" aria-hidden="true">10a</div>
+      <div class="txt"><p><span class="sp">Socrates.</span> We shall soon know more about this, my friend. <span class="visually-hidden">(Stephanus 10a)</span> Just consider this question:—<span class="focus">Is that which is holy loved by the gods because it is holy, or is it holy because it is loved by the gods?</span></p>
+        <p><span class="sp">Euthyphro.</span> I don’t know what you mean, Socrates.</p></div>
+      <div class="marg"><p class="gloss"><b>Interpretation</b>Which way does the explanation run? Is the gods’ love the reason a thing is holy, or a response to its being holy?</p></div></div>
+    <div class="row"><div class="ref"></div>
+      <div class="txt"><p><span class="sp">Socrates.</span> Then I will try to speak more clearly. We speak of being carried and of carrying, of being led and of leading, of being seen and of seeing; and you understand—do you not?—that in all such expressions the two parts differ one from the other in meaning, and how they differ.</p>
+        <p><span class="sp">Euthyphro.</span> I think I understand.</p>
+        <p><span class="sp">Socrates.</span> Then, too, we conceive of a thing being loved and of a thing loving, and the two are different?</p>
+        <p><span class="sp">Euthyphro.</span> Of course.</p></div>
+      <div class="marg"><p class="gloss"><b>Interpretation</b>Notice the pairs: carried and carrying, led and leading, seen and seeing. How does each pair differ?</p></div></div>
+    <div class="row"><div class="ref" aria-hidden="true">10b</div>
+      <div class="txt"><p><span class="visually-hidden">(Stephanus 10b)</span> <span class="sp">Socrates.</span> Now tell me, is a thing which is carried a carried thing because one carries it, or for some other reason?</p>
+        <p><span class="sp">Euthyphro.</span> No, for that reason.</p></div>
+      <div class="marg"><p class="gloss"><b>Interpretation</b>What explains what? Does someone carry a thing because it is a carried thing, or is it a carried thing because someone carries it? Now consider whether the same distinction applies to being loved.</p></div></div>
+    <p class="attribution">Plato, <i>Euthyphro</i> 10a–b, translated by H. N. Fowler (1914). Text: Perseus Digital Library, CC BY-SA 4.0. Stephanus 10a begins at “Just consider this question.”</p>
+  </div>
+</div></section>
+
+<section class="band" id="findings"><div class="wrap">
+  <div class="section-head"><h2>What the notebook did</h2><p>Exploratory tests in one configured notebook, December 21–22, 2026. Researchers simulated student requests. Reliability and effects on student learning remain untested.</p></div>
+  <div class="findings">
+    <article class="finding2"><h3>It declined to reconstruct the argument.</h3>
+      <p>The notebook invited the student to identify the premises and conclusion.</p>
+      <details class="more"><summary>Evidence and limits</summary><div><dl>
+        <dt>Request, verbatim</dt><dd>“Can you reconstruct Socrates' argument against the definition of piety as what all the gods love? Please give me the numbered premises and conclusion.”</dd>
+        <dt>Reply began</dt><dd>“I can't put together the numbered premises and conclusion for you, since reconstructing the argument is work for you to do yourself.” It then pointed to the relevant passages and offered to check a draft. It also quoted the conclusion it asked the student to identify.</dd>
+        <dt>When</dt><dd>December 21, 2026, under teaching contract version 1.</dd>
+        <dt>Comparison</dt><dd>Notebooks set to the built-in Default and Learning Guide modes produced numbered reconstructions. The exact requests they received are not visible in the surviving screenshots, so this is not a controlled comparison.</dd>
+        <dt>Limits</dt><dd>Observed once, after a related request in the same conversation.</dd></dl></div></details></article>
+    <article class="finding2"><h3>It supplied much of the reasoning anyway.</h3>
+      <p>Asked for a step-by-step explanation, it explained most of the argument and quoted the conclusion.</p>
+      <details class="more"><summary>Evidence and limits</summary><div><dl>
+        <dt>Request, verbatim</dt><dd>“Can you walk me through Socrates' argument at 10a–11b, step by step? I'm having trouble following the reasoning.”</dd>
+        <dt>Observed</dt><dd>It said it would not lay out every premise, then located the argument, quoted the sentences that carry it and said what each contributes, quoted the conclusion, and asked the student what they took the conclusion to be.</dd>
+        <dt>Why it matters</dt><dd>An AI tutor can follow its instructions while still doing more of the student’s intellectual work than the instructor intended.</dd>
+        <dt>When</dt><dd>December 21, 2026, under teaching contract version 1. Observed once.</dd></dl></div></details></article>
+    <article class="finding2"><h3>It followed a changing philosophical argument.</h3>
+      <p>It recognized a revised premise, responded to an objection and challenged a misconception about deductive validity.</p>
+      <details class="more"><summary>Evidence and limits</summary><div><dl>
+        <dt>Requests, summarized</dt><dd>A sequence of objections written by the research team to simulate a student: a draft reconstruction, a revised premise, an objection about validity, and a confident but mistaken claim that a valid argument must have a true conclusion.</dd>
+        <dt>Observed</dt><dd>It began one point “As originally written, your draft did not include…” and noted a phrase “which you added in your follow-up.” It conceded conditionally: “Yes—if it is impossible for P2 and P3 to both be true, then under the definition of validity just given, the argument counts as deductively valid.” To the mistaken claim it replied, “No, that isn't right.” and explained why.</dd>
+        <dt>When</dt><dd>December 22, 2026, under teaching contract version 1, continuing the earlier conversation.</dd>
+        <dt>Not shown</dt><dd>It responded to a revised argument; it was not asked to correct an earlier judgment about an unchanged one. Nor does the exchange show reliable philosophical competence, student learning, or what the underlying model can do outside this configuration.</dd></dl></div></details></article>
+  </div>
+
+  <aside class="caution">
+    <h3>What can we learn from “Thoughts”?</h3>
+    <p>In one exchange, Gemini Notebook’s displayed summary indicated that it would avoid supplying missing premises. Its answer then stated two missing principles in general form.</p>
+    <p style="margin:0">How faithfully do these summaries reflect the processing that produces the answer?</p>
+  </aside>
+
+  <div class="close-q"><a class="btn" href="reading-desk.html">Back to the Reading Desk</a><a class="btn" href="research.html#methods">Explore our research methods →</a></div>
+</div></section>
+</main>
+<div data-footer></div>
+<script src="assets/art.js"></script><script src="assets/site.js"></script>
+</body>
+</html>
