@@ -2,25 +2,28 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI and University Governance · Responsible AI at the U</title>
+<title>AI Notebooks for Campus Governance · University Service · Responsible AI at the U</title>
 <link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div data-header></div>
 <main id="main">
 <div class="page-head"><div class="wrap"><div>
-  <h1>Helping committees discharge their constitutional duties</h1>
-  <p class="lede" style="margin:0">We are investigating how curated Google notebooks can provide committee members with the information and context they need to discharge their constitutional duties.</p>
+  <p class="cat gov-c">University Service</p>
+  <h1>AI Notebooks for Campus Governance</h1>
+  <p class="lede"><i>Can curated AI notebooks help members of the Morris campus community understand the institution’s educational mission, financial circumstances and governance responsibilities?</i></p>
+  <p style="margin:0">We are investigating how curated notebooks can give committee members the information and context they need to discharge their constitutional duties.</p>
 </div></div></div>
 
 <section class="band" id="examining"><div class="wrap">
   <h2 class="sec-h"><i>Examining Our Future</i></h2>
-  <p class="lead-p"><i>Examining Our Future</i> is an independent, faculty-led inquiry into the future of the University of Minnesota Morris. Three complementary research notebooks support the inquiry.</p>
+  <p class="lead-p"><i>Examining Our Future</i> is an independent, faculty-led inquiry into the future of the University of Minnesota Morris. It begins with three questions: <i>What is Morris for? What is financially possible? How should decisions be made?</i> Three complementary research notebooks support it.</p>
   <div class="trio">
-    <div><h3>Educational Purpose</h3><p class="q">What is Morris for?</p><p class="nb">The Examined Institution</p></div>
-    <div><h3>Financial Reality</h3><p class="q">What is financially possible?</p><p class="nb">The Finance Wizard</p></div>
-    <div><h3>Shared Governance</h3><p class="q">How should decisions be made?</p><p class="nb">The Governance Wizard</p></div>
+    <div><p class="cat gov-c">Educational Purpose</p><h3>The Examined Institution</h3><p class="q">What kind of public liberal arts college should Morris be, and why does it matter?</p></div>
+    <div><p class="cat gov-c">Financial Reality</p><h3>The Finance Wizard</h3><p class="q">What resources, constraints, trade-offs and alternatives shape the choices available?</p></div>
+    <div><p class="cat gov-c">Shared Governance</p><h3>The Governance Wizard</h3><p class="q">Who has authority, what procedures apply and what may the campus and its governance bodies do in consequential decisions?</p></div>
   </div>
+  <p class="roles">The notebooks provide information and point to their sources. Members examine that evidence. The committee exercises its own judgment.</p>
   <p style="margin:0"><a class="btn" href="https://z.umn.edu/examine"><span>Explore <i>Examining Our Future</i> →</span></a></p>
 </div></section>
 
@@ -32,9 +35,51 @@
     <li>How can committee members evaluate the information and reasoning they provide?</li>
     <li>Can access to these resources improve participation in university governance?</li>
   </ul>
+  <details class="more try" id="example"><summary>Try an example: checking a budget answer</summary><div>
+  <div class="budget" data-budget>
+    <p class="flag" style="margin:0">Fictional example. All figures and documents are invented.</p>
+    <div class="body">
+      <div>
+        <p class="eyebrow">A committee member asks</p>
+        <p class="ask-q">“What assumptions underlie the projected budget shortfall?”</p>
+        <p class="eyebrow" style="margin-top:var(--s3)">An illustrative notebook answer</p>
+        <p>The projected shortfall of $2.4 million for next year rests on two assumptions: enrollment falls by 3 percent <button class="cite-btn" type="button" data-src="1" aria-expanded="false" aria-controls="src-1">1</button>, and salary costs rise by 4 percent <button class="cite-btn" type="button" data-src="2" aria-expanded="false" aria-controls="src-2">2</button>.</p>
+        <ul class="sources2">
+          <li><div class="row"><button class="cite-btn" type="button" data-src="1" aria-expanded="false" aria-controls="src-1">1</button> Enrollment projection, March <span class="state" data-state="1">Not opened</span></div>
+            <div class="doc" id="src-1" hidden><p class="dh">FICTIONAL RECORD · ENROLLMENT PROJECTION, MARCH</p>Projected fall enrollment: 1,480 students, down 3 percent from 1,526. Prepared before this spring’s admissions results were available.</div></li>
+          <li><div class="row"><button class="cite-btn" type="button" data-src="2" aria-expanded="false" aria-controls="src-2">2</button> Budget model, April <span class="state" data-state="2">Not opened</span></div>
+            <div class="doc" id="src-2" hidden><p class="dh">FICTIONAL RECORD · BUDGET MODEL, APRIL</p>Assumptions: salary costs rise 4 percent; tuition rates unchanged; state support flat. Projected shortfall: $2.4 million.</div></li>
+        </ul>
+        <p class="small muted">Opening a source is not the same as checking it.</p>
+      </div>
+      <div>
+        <p class="ask-q" style="font-size:var(--step-1);margin-top:0">Does the answer capture all the assumptions behind the shortfall?</p>
+        <details class="more"><summary>Compare with the sources</summary><div>
+          <p style="margin:0">Not quite. The budget model also assumes that tuition rates and state support stay flat, and the answer left both out. The enrollment projection was also made before this spring’s admissions results.</p></div></details>
+        <p class="eyebrow" style="margin-top:var(--s3)">Questions a member might bring to the committee</p>
+        <ul class="member-qs"><li>How does the shortfall change if enrollment holds steady?</li><li>What would a change in tuition or state support do to the proposed reductions?</li><li>Which expenditures besides instruction could be considered, and with what consequences?</li></ul>
+      </div>
+    </div>
+  </div>
+  </div></details>
 </div></section>
 </main>
 <div data-footer></div>
-<script src="assets/art.js"></script><script src="assets/site.js"></script>
+<script src="assets/site.js"></script>
+<script>
+(function () {
+  var host = document.querySelector('[data-budget]');
+  host.querySelectorAll('[data-src]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var n = b.getAttribute('data-src'), doc = document.getElementById('src-' + n), open = doc.hidden;
+      doc.hidden = !open;
+      host.querySelectorAll('[data-src="' + n + '"]').forEach(function (x) { x.setAttribute('aria-expanded', open ? 'true' : 'false'); });
+      var st = host.querySelector('[data-state="' + n + '"]');
+      if (open) { st.textContent = 'Opened'; st.classList.add('opened'); }
+      if (open && b.closest('p')) doc.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+  });
+})();
+</script>
 </body>
 </html>

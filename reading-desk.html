@@ -2,23 +2,23 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Introduction to Philosophy Reading Desk · Responsible AI at the U</title>
+<title>Introduction to Philosophy · Teaching and Learning · Responsible AI at the U</title>
 <link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div data-header></div>
 <main id="main">
 <div class="page-head"><div class="wrap"><div>
-  <h1>Introduction to Philosophy Reading Desk</h1>
-  <p class="lede"><i>Can AI help students read philosophy texts without doing their thinking for them?</i></p>
-  <p>We are developing an AI tutor for an introductory philosophy course using Gemini Notebook.</p>
-  <p style="margin:0">Students need to interpret difficult texts, reconstruct arguments, identify objections and defend their own positions. How can we configure a tutor to help them develop these abilities?</p>
+  <p class="cat desk-c">Teaching and Learning</p>
+  <h1>Introduction to Philosophy</h1>
+  <p class="lede"><i>Can we configure AI to help students develop the intellectual capacities that studying philosophy requires?</i></p>
+  <p style="margin:0">We are investigating how notebooks, skills and other configurable AI environments can support an entire introductory philosophy course. Students learn to read and interpret philosophical texts, reconstruct arguments, develop and evaluate objections, and defend and revise their own positions. We study how AI assistance can be configured to support that work, and whether the configured tools have the judgment it requires.</p>
 </div></div></div>
 
 <section id="contracts"><div class="wrap narrow">
   <h2 class="sec-h">Teaching contracts</h2>
   <p class="lead-p">A teaching contract specifies how an AI tutor should work with students. It describes the educational objectives, the assistance the tutor should provide and the intellectual work students should undertake themselves.</p>
-  <p>An instructor might ask the tutor to</p>
+  <p>The instructor writes the contract in plain language and gives it to the notebook as a source, with an instruction to follow it. An instructor might ask the tutor to</p>
   <ul class="ticks">
     <li>Help students identify the premises and conclusion of an argument.</li>
     <li>Ask students to explain and defend their interpretations.</li>
@@ -41,16 +41,31 @@
 </div></section>
 
 <section class="band"><div class="wrap">
-  <h2 class="sec-h">Two research questions</h2>
+  <h2 class="sec-h">Two questions for every contract</h2>
   <div class="pair">
-    <div><h3>Pedagogical scaffolding</h3><p>Can instructors configure an AI tutor to follow their teaching methods reliably?</p></div>
-    <div><h3>AI capabilities</h3><p>Can the tutor exercise the philosophical and pedagogical judgment those methods require?</p><p class="muted">Recognizing an ambiguity, assessing an objection and determining whether a student has adequately defended a position each require intellectual judgment.</p></div>
+    <div><h3>Does the tutor honor it?</h3><p>Can instructors configure an AI tutor to follow their teaching methods reliably?</p></div>
+    <div><h3>Does the tutor have the judgment?</h3><p>Can the tutor exercise the philosophical and pedagogical judgment those methods require?</p><p class="muted">Recognizing an ambiguity, assessing an objection and determining whether a student has adequately defended a position each require intellectual judgment.</p></div>
   </div>
 </div></section>
 
-<section><div class="wrap">
-  <h2 class="sec-h">Current investigation</h2>
-  <p>We are conducting exploratory tests using Plato’s <i>Euthyphro</i>.</p>
+<section id="configurations"><div class="wrap">
+  <h2 class="sec-h">Notebooks and skills</h2>
+  <div class="configs">
+    <div><p><span class="status observed">Exploratory testing</span></p><h3>Notebooks</h3><p>A notebook answers from the sources an instructor provides. Our working notebook holds Plato’s <i>Euthyphro</i> and its teaching contract, and has been tested in exploratory sessions.</p></div>
+    <div><p><span class="status hypothesis">Under investigation</span></p><h3>Skills</h3><p>Skills could allow instructors to define reusable teaching procedures for activities such as reconstructing arguments, developing objections and preparing for classroom discussion. We are investigating how these procedures might work alongside course notebooks.</p>
+      <details class="more"><summary>What is known, and what is not</summary><div><dl>
+        <dt>Documented by Google</dt><dd>Skills can include files from Google Drive and notebooks, and can be shared; people a skill is shared with can read its instructions and files.</dd>
+        <dt>Unresolved</dt><dd>Google’s pages disagree about who may use skills: one requires users to be 18 or over, another says skills in the Gemini app are available to users of all ages. One page also says that, for now, a skill with a notebook attached can’t be shared.</dd>
+        <dt>At our university</dt><dd>Not yet confirmed for student accounts.</dd>
+        <dt>Tested by us</dt><dd>Not yet.</dd>
+      </dl><p class="small muted" style="margin:8px 0 0">Google’s documentation as read on December 22, 2026.</p></div></details></div>
+    <div><p><span class="status proposed">Proposed</span></p><h3>A course-wide design</h3><p>Notebooks for each unit of the course, from Plato and Aristotle onward, sharing one teaching contract. Not yet adopted or built.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="reading-desk"><div class="wrap narrow">
+  <h2 class="sec-h">The Reading Desk</h2>
+  <p>The Reading Desk is a proposed course reading environment in which students engage with primary texts alongside an AI tutor configured according to an instructor’s teaching contract. Our first investigation focuses on Plato’s <i>Euthyphro</i>.</p>
   <p style="margin:0"><a class="btn" href="euthyphro.html"><span>Explore the <i>Euthyphro</i> investigation →</span></a></p>
 </div></section>
 </main>
@@ -59,6 +74,6 @@
 /* The Euthyphro material is on euthyphro.html. Keep old links such as reading-desk.html#findings working. */
 (function () { var h = location.hash; if (h === '#findings') location.replace('euthyphro.html' + h); })();
 </script>
-<script src="assets/art.js"></script><script src="assets/site.js"></script>
+<script src="assets/site.js"></script>
 </body>
 </html>

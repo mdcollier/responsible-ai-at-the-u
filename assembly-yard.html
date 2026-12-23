@@ -3,75 +3,16 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Assembly Yard · Responsible AI at the U</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=research.html#extending">
+<link rel="canonical" href="research.html#extending">
 <link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<div data-header></div>
-<main id="main">
-<div class="page-head"><div class="wrap"><div>
-  <h1>The Assembly Yard</h1>
-  <p class="lede"><i>Can we assemble tools designed for enterprise work into effective tools for student learning?</i></p>
-  <p>Google Workspace and Gemini provide applications for collecting, organizing, analyzing and communicating information. What teaching tools can we build by connecting them?</p>
-  <p style="margin:0">We invite educators to take up this challenge using applications they already have.</p>
-  <div class="head-actions"><a class="btn primary" href="#bench" data-start>Start building</a><a class="btn" href="#bench" data-hero-example>Load an example</a></div>
-</div></div></div>
-
-<section class="band" id="classroom-document"><div class="wrap narrow">
-  <p style="margin:0 0 12px"><span class="status proposed">Proposed design</span></p>
-  <h2 class="sec-h" style="margin-bottom:var(--s2)">A classroom-aware document</h2>
-  <p class="lede"><i>What if an AI tutor could respond to students in light of what has happened in class?</i></p>
-  <p>After each class, the instructor updates a document recording the topics and distinctions covered, the questions and misconceptions that arose, the current objectives and what students should still discover for themselves. The tutor would draw on the document when it helps students.</p>
-  <p>Could we build this with Google Workspace and Gemini?</p>
-  <p style="margin:0"><a href="#bench" data-load="class-notes">Sketch it on the workbench →</a></p>
-</div></section>
-
-<dialog class="part-info" id="part-info" aria-labelledby="pi-title"><div class="in">
-  <div class="top"><span id="pi-art"></span><div><p class="eyebrow" id="pi-tag" style="margin:0 0 4px"></p><h2 id="pi-title"></h2></div></div>
-  <dl id="pi-body"></dl>
-  <div class="acts"><button class="btn primary" type="button" id="pi-add">Add to workbench</button><button class="btn" type="button" id="pi-close">Close</button></div>
-</div></dialog>
-
-<section id="bench"><div class="wrap">
-  <div class="section-head"><h2>What do you want students to learn?</h2><p>Choose an example or build your own. Select two tools on the bench to connect them. Select a connection to see how it works.</p></div>
-  <div class="examples" role="group" aria-label="Examples" data-examples></div>
-  <div class="bench" data-bench>
-    <div class="tray"><p class="eyebrow">Parts · add one, or select <span class="i-glyph" aria-hidden="true">i</span> to learn about it</p><div class="tray-list"></div></div>
-    <div class="table">
-      <div class="mat-wrap"><div class="mat"><div class="ruler" aria-hidden="true"></div><svg class="wires" aria-label="Connections"></svg></div></div>
-      <p class="hint" aria-live="polite"></p>
-      <p class="untested">Connections have not yet been tested in a University of Minnesota account.</p>
-      <div class="legend-groups"><div><p>These count</p><div class="legend-strip" id="legend-count"></div></div><div><p>These don’t count yet</p><div class="legend-strip" id="legend-nocount"></div></div></div>
-    </div>
-    <aside class="side" aria-label="Selection and achievements">
-      <div class="info" hidden></div>
-      <div class="meter" aria-label="Achievement meter">
-        <div class="display"><span class="count">0</span><span class="count-label">tools in one assembly</span></div>
-        <p class="level"></p>
-        <div class="badges"></div>
-        <p class="rule">Connect two tools to become a Builder, three to become an Inventor and four to become an Assembly Star. More tools do not necessarily make a better design.</p>
-        <div class="meter-note"></div>
-      </div>
-      <button class="btn" type="button" data-clear>Clear the bench</button>
-    </aside>
-    <div class="example" hidden></div>
-    <details class="text-version"><summary>Text version of the bench</summary><div class="tv"></div></details>
-  </div>
-  <div class="workshop">
-    <p class="wtitle"><i>Some Assembly Required: Building Teaching Tools with AI and Google Workspace</i></p>
-    <p>Workshop in preparation.</p>
-    <ol><li>What does your invention help students learn?</li><li>Who does the intellectual work?</li><li>How would you know whether it works?</li></ol>
-  </div>
-</div></section>
+<main id="main" class="wrap" style="padding-top:var(--s6);padding-bottom:var(--s6)">
+  <h1 style="font-size:var(--step-3)">The Assembly Yard</h1>
+  <p>This page has moved. <a href="research.html#extending">Continue to our research on extending notebook capabilities</a>.</p>
 </main>
-<div data-footer></div>
-<script src="assets/art.js"></script><script src="assets/inventory.js"></script><script src="assets/ay-core.js"></script>
-<script src="assets/site.js"></script><script src="assets/assembly.js"></script><script src="assets/bench.js"></script>
-<script>
-(function () {
-  var bench = document.getElementById('bench');
-  document.querySelector('[data-start]').addEventListener('click', function () { setTimeout(window.BENCH.focusTray, 300); });
-  document.querySelector('[data-hero-example]').addEventListener('click', function () { window.BENCH.requestExample('attempt-first'); });
-})();
-</script>
+<script>location.replace('research.html#extending');</script>
 </body>
 </html>
